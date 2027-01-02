@@ -1,0 +1,46 @@
+Breezy Weather estas funkciriĉa, libera kaj malfermitkoda veteraplikaĵo laŭ Material 3 Expressive, kun bone pripensitaj bildigoj. Ĝi subtenas prognozojn, realtempajn veterkondiĉojn, tujprognozojn, aerkvaliton, polenon kaj atentigojn el pli ol 50 veterfontoj, kiel ekzemple Open-Meteo.
+
+<b>Funkcioj</b>
+
+- Ĉiutagaj kaj ĉiuhoraj prognozoj por ĝis 16 tagoj
+- Precipitaĵo en la venonta horo
+- Realtempaj veterkondiĉoj
+- Informoj pri aerkvalito, alergenoj kaj efemeridoj
+- Atentigoj pri severa vetero kaj precipitaĵo
+- Laŭvola kunhavigo de datumoj kun aliaj aplikaĵoj (ekzemple Gadgetbridge)
+- Atento al alirebleco por ekranlegiloj kaj aliaj regionaj agordoj
+
+<b>Aspekto</b>
+
+- Material 3 Expressive
+- Detalaj 24-horaj diagramoj
+- Aŭtomata malhela reĝimo
+- Propraj pakoj de piktogramoj
+- Granda elekto de fenestraĵoj
+- Viva ekranfono
+
+<b>Fontoj</b>
+
+- En ĉiuj versioj: Open-Meteo, ANAM-BF, Bright Sky (DWD), DCCMS, DMN, DWR, EMI, FOSS Public Alert Server, GMet, IGEBU, INM, KNMI, Mali-Météo, Météo Benin, Météo Tchad, Météo Togo, Mettelsat, MSD, Pirate Weather, SMA (Seychelles), SMA (Sudan), SSMS
+- Neliberaj aŭ ne memgastigeblaj (ne inkluzivitaj en versioj kun la sufikso _freenet): AccuWeather, AEMET, Atmo Auvergne-Rhône-Alpes, Atmo France, ATMO GrandEst, Atmo Hauts-de-France, AtmoSud, Baidu IP location, BMD, BMKG, CWA, DMI, ECCC, EKUK, EPD (Hong Kong), GeoNames, GeoSphere AT, HERE, HKO, Ilmateenistus, IMD, IMS, IP.SB, IPMA, LHMT, LVĢMC, JMA, MET Éireann, MET Norway, Met Office UK, Meteo AM, Météo-France, MeteoLux, MGM, Mixed China sources, NAMEM, NCDR, NCEI, NLSC, NWS, OpenWeather, PAGASA, SMG, Veðurstofa Íslands, WMO Severe Weather
+
+<b>Permesoj</b>
+
+Necesaj:
+
+- Reto (ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, INTERNET): por elŝuti veterajn datumojn el fontoj en la interreto
+
+Laŭvolaj:
+
+- Fonaj servoj (RECEIVE_BOOT_COMPLETED, WAKE_LOCK, SET_ALARM, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC, FOREGROUND_SERVICE_SPECIAL_USE): fonaj ĝisdatigoj de la vetero kaj planitaj sciigoj pri la prognozo
+- Ignori baterian optimumigon (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS): helpas eviti, ke la sistemo haltigu la aplikaĵon en kelkaj aparatoj
+- Sendi sciigojn (POST_NOTIFICATIONS): atentigoj, precipitaĵo, prognozo por hodiaŭ/morgaŭ, sciiga fenestraĵo, progreso de fonaj ĝisdatigoj, ktp.
+- Loko (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, ACCESS_BACKGROUND_LOCATION): por montri la veteron en via nuna loko
+- Konservejo (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE): helpas agordi la vivan veteran ekranfonon kaj/aŭ fenestraĵojn en kelkaj aparatoj
+- Kahelo (EXPAND_STATUS_BAR): ebligas lanĉi la aplikaĵon el la Rapidaj agordoj
+
+<b>Licenco</b>
+
+- GNU Lesser General Public License v3.0
+- This License does not grant any rights in the trademarks, service marks, or logos of any Contributor.
+- Misrepresentation of the origin of that material is prohibited, and modified versions of such material must be marked in reasonable ways as different from the original version.

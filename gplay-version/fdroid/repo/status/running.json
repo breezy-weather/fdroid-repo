@@ -1,0 +1,35 @@
+{
+  "/etc/issue.net": "Debian GNU/Linux forky/sid",
+  "antiFeatures": {},
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty",
+    "--delete-unknown",
+    "--use-date-from-apk"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798867488539,
+  "failedBuilds": {},
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [],
+  "noPackages": [
+    "org.breezyweather"
+  ],
+  "noUpdateCheck": [
+    "org.breezyweather"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798867485496,
+    "index.make repo": 1798867486299,
+    "prepare_apps repo": 1798867486294,
+    "process_apks": 1798867485496,
+    "read_added_date_from_all_apks": 1798867486293,
+    "remove_apks": 1798867486293,
+    "scan_repo_files": 1798867486292
+  },
+  "startTimestamp": 1798867485000,
+  "subcommand": "update"
+}
